@@ -22,11 +22,12 @@ team. Computer Science with a concentration in cybersecurity.
 
 <img src="./hd-competition.svg" width="620" alt="competition"/>
 
-**[SECON27](https://github.com/jr-cho/SECON27)** &nbsp;·&nbsp; `docs` &nbsp;·&nbsp; <samp>current</samp><br>
+**[SECON27](https://github.com/jr-cho/SECON27)** &nbsp;·&nbsp; `ros2` `python` &nbsp;·&nbsp; <samp>current, c++ next</samp><br>
 Fully autonomous robot for the SoutheastCon 2027 stock car race.<br>
 Three laps on a 4x8 ft oval, one pit stop to swap tires, a school<br>
-flag raised on the last lap. Three minutes, no external control<br>
-once the match starts. AprilTags mark the assigned pit spot.
+flag raised on the last lap, no external control once it starts.<br>
+ROS 2 nodes handle the camera, AprilTag and lane perception, pit<br>
+stop and race planning, tested in a Gazebo sim of the field.
 
 **[SECON26](https://github.com/jr-cho/SECON26)** &nbsp;·&nbsp; `c` `c++` `python`<br>
 Ground robot and micro UAV for the SoutheastCon 2026 lunar rescue.<br>
@@ -97,7 +98,7 @@ before that code moved onto the robot.
 <img src="./hd-stack.svg" width="620" alt="stack"/>
 
 <samp>embedded &nbsp; c &nbsp; c++ &nbsp; esp32 &nbsp; raspberry pi</samp><br>
-<samp>robotics &nbsp; motor and servo control &nbsp; i2c &nbsp; ardupilot &nbsp; px4 &nbsp; ir comms &nbsp; computer vision</samp><br>
+<samp>robotics &nbsp; ros 2 &nbsp; gazebo &nbsp; motor and servo control &nbsp; i2c &nbsp; ardupilot &nbsp; px4 &nbsp; ir comms &nbsp; computer vision</samp><br>
 <samp>security / ml &nbsp; python &nbsp; scikit-learn &nbsp; lightgbm &nbsp; jupyter &nbsp; network forensics</samp><br>
 <samp>systems &nbsp; linux &nbsp; cmake &nbsp; make &nbsp; docker &nbsp; podman &nbsp; git &nbsp; github runners</samp><br>
 <samp>also &nbsp; python &nbsp; go &nbsp; typescript &nbsp; nix</samp><br>
