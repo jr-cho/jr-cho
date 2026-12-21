@@ -22,7 +22,7 @@ team. Computer Science with a concentration in cybersecurity.
 
 <img src="./hd-competition.svg" width="620" alt="competition"/>
 
-**[SECON27](https://github.com/jr-cho/SECON27)** &nbsp;·&nbsp; `ros2` `python` &nbsp;·&nbsp; <samp>current, c++ next</samp><br>
+**[SECON27](https://github.com/jr-cho/SECON27)** &nbsp;·&nbsp; `ros2` `python`<br>
 Fully autonomous robot for the SoutheastCon 2027 stock car race.<br>
 Three laps on a 4x8 ft oval, one pit stop to swap tires, a school<br>
 flag raised on the last lap, no external control once it starts.<br>
